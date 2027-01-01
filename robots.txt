@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dody4714.github.io/tukang-siling/sitemap.xml
